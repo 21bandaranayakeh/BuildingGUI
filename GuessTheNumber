@@ -1,0 +1,12 @@
+import tkinter as tk
+from tkinter import messagebox
+import random
+
+a = random.randint(1,10)
+root = tk.Tk()
+root.title('Number Guessing Game')
+root.geometry('400x350')
+title = tk.Label(root, text="Guess a number between 1 and 10", font=("Arial", 16, "bold"))
+title.place(x=45, y=35)
+
+root.mainloop()
